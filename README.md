@@ -12,7 +12,7 @@ A Game Programmer + Game Developer looking to make my mark in the industry.
 - 🎮 Plays: Action Adventure, First Person Shooters, Platformers
   - Currently Playing: [Yakuza 0](https://yakuza.sega.com/yakuza0/home.html)
 
-- (https://github.com/ASGitH/ASGitH.github.io)
+- [Portfolio/Website](https://github.com/ASGitH/ASGitH.github.io)
 <!--
 **ASGitH/ASGitH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
